@@ -1,10 +1,5 @@
 # 🎓 My Digital Twin & IoT Learning Journey
 
-**Role:** IoT & Control System Student  
-**Focus:** Industrial Automation, OT Security, and Digital Twin Implementation
-
-บันทึกการเรียนรู้นี้สรุปเส้นทางจากการทำความเข้าใจระบบควบคุมพื้นฐาน สู่การสร้างคู่แฝดดิจิทัล (Digital Twin) ที่มีความซับซ้อน ปลอดภัย และนำไปใช้งานได้จริงในอุตสาหกรรม
-
 ---
 
 ## 1. Thailand’s Industrial Automation & OT Security 🏭
